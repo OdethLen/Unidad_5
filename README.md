@@ -30,14 +30,7 @@ Desplegar, configurar y validar dos entornos de virtualización (**Oracle VM Vir
 ## 1. Descripción del Proyecto
 Proyecto integrador de virtualización en **VMware Workstation** sobre el host `srv-infra` (`Ubuntu 64-bit`), integrando en una topología cliente/servidor los cinco servicios esenciales configurados: **DNS**, **DHCP**, **Web HTTPS**, **Base de Datos** y **Almacenamiento**. Incluye gestión de *snapshots* para restauración controlada ante fallos de configuración y automatización/replicación de la infraestructura.
 
-## 2. Entregables
-- **Memoria técnica en PDF:** Inventario de servicios, arquitectura de red virtualizada, bitácora de contingencia/restauración y conclusiones de desempeño.
-- **Repositorio público en GitHub:** `Unidad_5/Tarea_5.3/` con documentación, manual de reconstrucción y scripts de despliegue/verificación.
-- **Video demostrativo en YouTube:** Recorrido de la infraestructura, paso de tráfico entre servicios y restauración de *snapshot* en caliente con cámara web en la esquina inferior derecha.
-
----
-
-## 3. Inventario de Servicios (`srv-infra`)
+## 2. Inventario de Servicios (`srv-infra`)
 
 | Servicio | Unidad / Componente | Estado | Detalles Observados |
 | :--- | :--- | :--- | :--- |
@@ -49,7 +42,7 @@ Proyecto integrador de virtualización en **VMware Workstation** sobre el host `
 
 ---
 
-## 4. Estructura de la Carpeta `Tarea_5.3`
+## 3. Estructura de la Carpeta `Tarea_5.3`
 
 ```text
 Tarea_5.3/
