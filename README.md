@@ -9,7 +9,7 @@ Desplegar, configurar y validar dos entornos de virtualización (**Oracle VM Vir
 
 | Característica | Entorno 1: Oracle VM VirtualBox | Entorno 2: VMware Workstation |
 | :--- | :--- | :--- |
-| **Sistema Operativo Invitado** | Ubuntu Server | Ubuntu 64-bit (`srv-infra`) |
+| **Sistema Operativo Invitado** | Ubuntu 24 | Ubuntu 24 (`srv-infra`) |
 | **Asignación de CPU / RAM** | vCPU dedicados / 5293 MB RAM (`PIIX3`, `I/O APIC`) | 2 vCPU / 8 GB RAM (8192 MB) |
 | **Almacenamiento** | Disco virtual dinámico (thin provisioning) | 70 GB SCSI (aprovisionamiento dinámico) |
 | **Adaptador de Red 1** | `enp0s3` – Modo **NAT** | `ens33` – Modo **NAT** (`192.168.48.151/24` y `192.168.50.10/24`) |
